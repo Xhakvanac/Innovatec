@@ -1,0 +1,13 @@
+{
+  "_id": { "$oid": "66bc1234567890abcdef2222" },
+  "title": "Graduación periodo xxx",
+  "description": "graduación de generación xx-xx",
+  "building_asigned": "E-23", 
+  "classroom": "auditorio",
+  "date_time": { "$date": "2025-08-20T10:00:00.000Z" },
+  "organizer": "Dirección",
+  "category": { "$oid": "66bc1234567890abcdef1111" },
+  "status": "programado",
+  "createdAt": { "$date": "2025-08-10T00:00:00.000Z" },
+  "updatedAt": { "$date": "2025-08-10T00:00:00.000Z" }
+}

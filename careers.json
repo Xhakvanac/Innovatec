@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "CAR-TIC",
+    "name": "Information and Communication Technologies",
+    "description": "Enfoque general al desarrollo y gestión del software",
+    "created_at": "2025-07-23T22:00:00Z"
+  },
+  {
+    "_id": "CAR-MEC",
+    "name": "Mecatrónica",
+    "description": "Integración de sistemas mecánicos, electrónicos y de control.",
+    "created_at": "2025-07-23T22:00:00Z"
+  }
+]

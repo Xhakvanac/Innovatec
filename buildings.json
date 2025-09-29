@@ -1,0 +1,149 @@
+[
+  {
+    "_id": "E-24",
+    "geo_id": "E-24",
+    "name": "Edificio X",
+    "description": "Edificio de metal mecánica",
+    "media": "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg",
+    "accessibility": true,
+    "floors": 3,
+    "availability": true,
+    "student_frequency": "medium",
+    "id_services": ["LAB", "AUL"], 
+    "bathrooms": {
+      "floor_1": false,
+      "floor_2": true,
+      "floor_3": true
+    },
+    "entrances": [
+      {
+        "entrance_id": "EE-24",
+        "description": "Entrada principal",
+        "location_hint": "Enfrente al corredor"
+      }
+    ],
+    "id_careers": ["CAR-TIC", "CAR-MEC"],
+    "subjects": [
+      {
+        "name": "Laboratorio de mecatrónica",
+        "id_subjects": "LAB",
+        "floor": 1
+      },
+      {
+        "name": "Aula en el resto de edificio",
+        "id_subjects": "AUL",
+        "floor": 5
+      }
+    ],
+    "last_updated": "2025-07-31T23:00:00Z"
+  },
+  {
+    "_id": "E-23",
+    "geo_id": "E-23",
+    "name": "Edificio V",
+    "description": "Edificio Gimnasio Auditorio",
+    "media": "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg",
+    "accessibility": true,
+    "floors": 2,
+    "availability": true,
+    "student_frequency": "high",
+    "id_services": ["AUD", "OFI", "GIM"], 
+    "bathrooms": {
+      "floor_1": true,
+      "floor_2": false
+    },
+    "entrances": [
+      {
+        "entrance_id": "EE-23",
+        "description": "Entrada principal",
+        "location_hint": "Enfrente de biblioteca"
+      },
+      {
+        "entrance_id": "EE-23-2",
+        "description": "Entrada escaleras",
+        "location_hint": "Alado del auditorio"
+      }
+    ],
+    "id_careers": [],
+    "subjects": [
+      {
+        "name": "Gimnasio Emilio Sanchez Piedras",
+        "id_subjects": "GIM",
+        "floor": 1
+      },
+      {
+        "name": "Auditorio TEC",
+        "id_subjects": "AUD",
+        "floor": 1
+      },
+      {
+        "name": "Oficionas de viculación",
+        "id_subjects": "OFI",
+        "floor": 2
+      }
+    ],
+    "last_updated": "2025-07-31T23:00:00Z"
+  },
+  {
+    "_id": "E-14",
+    "geo_id": "E-14",
+    "name": "Edificio N",
+    "description": "Edificio de recursos materiales y mantenimiento",
+    "media": "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg",
+    "accessibility": true,
+    "floors": 1,
+    "availability": true,
+    "student_frequency": "low",
+    "id_services": ["OFI"], 
+    "bathrooms": {
+      "floor_1": false
+    },
+    "entrances": [
+      {
+        "entrance_id": "EE-14",
+        "description": "Entrada principal",
+        "location_hint": "Alado de edificio L"
+      }
+    ],
+    "id_careers": [],
+    "subjects": [
+      {
+        "name": "Oficionas de Recursos",
+        "id_subjects": "OFI",
+        "floor":1
+      }
+    ],
+    "last_updated": "2025-07-31T23:00:00Z"
+  },
+  {
+    "_id": "E-12",
+    "geo_id": "E-12",
+    "name": "Edificio L",
+    "description": "Edificio de unidad administrativa",
+    "media": "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg",
+    "accessibility": true,
+    "floors": 2,
+    "availability": true,
+    "student_frequency": "medium",
+    "id_services": ["OFI"], 
+    "bathrooms": {
+      "floor_1": true
+    },
+    "entrances": [
+      {
+        "entrance_id": "EE-12",
+        "description": "Entrada principal",
+        "location_hint": "Enfrente de plaza civíca"
+      }
+    ],
+    "id_careers": [],
+    "subjects": [
+      {
+        "name": "Oficionas de admistración",
+        "id_subjects": "OFI",
+        "floor":1
+      }
+    ],
+    "last_updated": "2025-07-31T23:00:00Z"
+  }
+]

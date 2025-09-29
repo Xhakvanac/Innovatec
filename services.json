@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "LAB",
+    "name": "Laboratorio",
+    "created_at": "2025-07-23T22:00:00Z"
+  },
+  {
+    "_id": "AUL",
+    "name": "Aula",
+    "created_at": "2025-07-23T22:00:00Z"
+  },
+  {
+    "_id": "OFI",
+    "name": "Oficina",
+    "created_at": "2025-07-23T22:00:00Z"
+  },
+  {
+    "_id": "BIB",
+    "name": "Biblioteca",
+    "created_at": "2025-07-23T22:00:00Z"
+  },
+  {
+    "_id": "GIM",
+    "name": "Gimnasio",
+    "created_at": "2025-07-23T22:00:00Z"
+  },
+  {
+    "_id": "AUD",
+    "name": "Auditorio",
+    "created_at": "2025-07-23T22:00:00Z"
+  }
+]

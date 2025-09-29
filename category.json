@@ -1,0 +1,7 @@
+{
+  "_id": { "$oid": "66bc1234567890abcdef1111" },
+  "nombre": "academica",
+  "descripcion": "Eventos relacionados con actividades académicas",
+  "createdAt": { "$date": "2025-08-01T00:00:00.000Z" },
+  "updatedAt": { "$date": "2025-08-01T00:00:00.000Z" }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "_id": { "$oid": "66bc1234567890abcdef1111" },
+    "name": "Sistemas",
+    "description": "Desarrollo y mantenimiento de software y hardware.",
+    "created_at": "2025-07-23T22:00:00Z"
+  },
+  {
+    "_id": { "$oid": "66bc1234567890abcdef1111" },
+    "name": "Mecatrónica",
+    "description": "Integración de sistemas mecánicos, electrónicos y de control.",
+    "created_at": "2025-07-23T22:00:00Z"
+  }
+]
